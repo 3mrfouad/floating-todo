@@ -1,0 +1,18 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build for Apple silicon and Intel
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show the Swift version
+        run: swiftc --version
+      - name: Build FloatingTodo.app
+        run: bash build.sh build

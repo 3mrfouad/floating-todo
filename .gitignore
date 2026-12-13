@@ -1,0 +1,7 @@
+# Build output
+*.app
+.build-tmp/
+*.zip
+
+# macOS
+.DS_Store
